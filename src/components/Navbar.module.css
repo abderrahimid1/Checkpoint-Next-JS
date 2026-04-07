@@ -1,0 +1,62 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+.scrolled {
+    padding: 1rem 3rem;
+    background: rgba(5, 5, 5, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--card-border);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    color: var(--foreground);
+}
+
+.links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.link {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--foreground);
+    opacity: 0.7;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: width 0.3s ease;
+    box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.link:hover {
+    opacity: 1;
+    color: var(--accent);
+}
+
+.link:hover::after {
+    width: 100%;
+}

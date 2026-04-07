@@ -1,0 +1,9 @@
+.footer {
+    padding: 2rem;
+    text-align: center;
+    border-top: 1px solid var(--card-border);
+    color: var(--foreground);
+    opacity: 0.5;
+    font-size: 0.9rem;
+    margin-top: 4rem;
+}
